@@ -334,6 +334,47 @@ ul.menu li a:hover {
 .service-items ul li {
     flex: 1 1 auto;
 }
+
+
+
+.nav-tabs .nav-link:hover{
+    border-color: #D7E5F5;
+}
+
+/* .nav-link:focus{ 
+    box-shadow: none;
+} */
+
+.nav-tabs .nav-link.active {
+  color: #495057;
+  background-color: #fff;
+  border-color: #D7E5F5 #D7E5F5 #ffffff;
+}
+
+.nav-tabs .nav-link {
+  border: 1px solid transparent;
+}
+
+/* .nav-tabs .nav-link.active {
+  border-color:  #ff0000;
+} */
+
+/* .nav-item{
+    
+    border: 10px solid red;
+} */
+
+
+/* .nav-tabs:hover{
+    border-width: 50px;
+    border-color: red;
+} */
+
+
+
+
+
+
 .service-items ul li button {
     background-color: #D7E5F5 !important;
 }
